@@ -17,7 +17,7 @@
 
 ## 👋 About me
 
-I build **AI tools for statistical programming that never get the last word**. In a trial analysis the risky failure is quiet: a translated SAS program that rounds a half differently, or a table whose denominator came from the wrong dataset. My work puts AI on the routine drafting (SAP → table shells and R programs, SAS → R translation, answering "where does this number come from?") and puts **an independent check behind every output**: rebuilt numbers compared to the published CSR, side-by-side SAS vs R diffs, and sign-off by a programmer and a statistician. The copilot drafts and routes; **people approve**.
+I build **AI tools for that never get the last word**
 
 ```text
 🔭  Building   →  TrialProof Studio and Forward 2028: AI drafts R for trial tables, independent checks verify every number
