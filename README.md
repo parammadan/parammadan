@@ -1,7 +1,7 @@
 <h1 align="center">Param Madan</h1>
 
 <p align="center">
-  <b>AI Software Engineer · Statistical Programming in R</b> — clinical trial tables · SAS → R migration · AI with independent validation
+  <b>AI Software Engineer 
 </p>
 
 <p align="center">
